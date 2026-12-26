@@ -3,7 +3,9 @@
 Play podcasts and remote audio URLs in a [Roon](https://roon.app) zone, from a small web page on your
 computer.
 
+- Search Apple Podcasts and fyyd for podcasts, and add them with one click.
 - Add podcasts by RSS address, or import your subscriptions as an OPML file from another podcast app.
+- Export your subscriptions as an OPML file.
 - Browse and filter episodes, then play one in any Roon zone.
 - Pause, stop and seek from the page.
 - Play a single audio file from its URL. Live streams may work too, but are less tested.
@@ -88,8 +90,8 @@ Leave the terminal open while you use re-mux, and press Ctrl+C to stop it. To st
 
 ## Using re-mux
 
-re-mux starts with a few shows. Add or remove them under **Shows**, and find new episodes under
-**Latest**. To play a single file, use **Play URL**.
+re-mux starts with a few shows. Add or remove them under **Shows**, look for more under
+**Search**, and find new episodes under **Latest**. To play a single file, use **Play URL**.
 
 ## Stop, restart and update
 
@@ -125,7 +127,8 @@ Updating doesn't change them. To uninstall, stop re-mux, then delete `~/re-mux` 
 re-mux has no account, analytics or tracking. Your subscriptions stay on the computer it runs on, and
 the web page can only be opened from there unless you turn on home network access. re-mux and your browser
 contact the sites that host your podcasts to load episodes and artwork, and Roon fetches the audio from
-them directly.
+them directly. When you search, re-mux sends what you typed to the directories you chose (Apple Podcasts
+and fyyd), and your browser loads the artwork of the shows found.
 
 ## Support
 
