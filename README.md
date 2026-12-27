@@ -104,8 +104,12 @@ If re-mux is running in the background:
 - **See its messages:** `cat ~/re-mux/re-mux.log`
 - **After a reboot:** run the `nohup` command again. It doesn't start by itself.
 
-To update, stop re-mux and run the install command again. It starts the new version in the terminal; to
-run that in the background, press Ctrl+C and use the `nohup` command.
+To update, open **About** and click **Update**, which appears when there's a newer version. re-mux downloads
+it, restarts, and keeps running the way you started it. If the new version doesn't start, re-mux goes back to
+the one you had. If you turned on home network access, anyone on your network can click Update too.
+
+To update by hand, or from version 0.3.0 or earlier, stop re-mux and run the install command again. It starts
+the new version in the terminal; to run that in the background, press Ctrl+C and use the `nohup` command.
 
 ## If Roon isn't found
 
@@ -132,6 +136,7 @@ the web page can only be opened from there unless you turn on home network acces
 contact the sites that host your podcasts to load episodes and artwork, and Roon fetches the audio from
 them directly. When you search, re-mux sends what you typed to the directories you chose (Apple Podcasts
 and fyyd), and your browser loads the artwork of the shows found.
+When you open **About**, re-mux asks GitHub for the latest version number, and **Update** downloads it from there.
 
 ## Support
 
