@@ -6,6 +6,7 @@ computer.
 - Search Apple Podcasts and fyyd for podcasts, and add them with one click.
 - Add podcasts by RSS address, or import your subscriptions as an OPML file from another podcast app.
 - Export your subscriptions as an OPML file.
+- Mark your favorite shows with a star, to find them under **Favorites**.
 - Tag your shows, and filter shows and episodes by tag.
 - Browse and filter episodes, then play one in any Roon zone.
 - Pause, stop and seek from the page.
