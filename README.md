@@ -13,9 +13,9 @@ computer.
 - Add podcasts by RSS address, or import your subscriptions as an OPML file from another podcast app.
 - Export your subscriptions as an OPML file.
 - Mark your favorite shows with a star, to find them under **Favorites**.
-- Tag your shows, and filter shows and episodes by tag.
+- Tag your shows, and filter shows and episodes by one or more tags.
 - Browse and filter episodes, then play one in any Roon zone.
-- Pause, stop and seek from the page.
+- Pause, stop, seek, and skip 15 or 30 seconds from the page.
 - See what you've played, and resume where you stopped.
 - Play a single audio file from its URL. Live streams may work too, but are less tested.
 
