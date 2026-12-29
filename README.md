@@ -16,6 +16,7 @@ computer.
 - Tag your shows, and filter shows and episodes by one or more tags.
 - Browse and filter episodes, then play one in any Roon zone.
 - Pause, stop, seek, and skip 15 or 30 seconds from the page.
+- Share an episode or a show with a link to its web page.
 - See what you've played, and resume where you stopped.
 - Play a single audio file from its URL. Live streams may work too, but are less tested.
 
